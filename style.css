@@ -27,7 +27,7 @@ header{
     display: flex;
     justify-content: center; 
     align-items: center; 
-    border: 2px solid red ;
+    
     
     margin: 12% 0;
     gap: 100px;
@@ -58,7 +58,7 @@ header{
     position: absolute;
     top: 0;
     text-align: center;
-    left: 20%;
+    left: 15%;
     font-size: 15px;
     
 }
@@ -73,7 +73,16 @@ header{
     position: absolute;
     top: 0;
     text-align: center;
-    left: 16%;
+    left: 13%;
     font-size: 10px;
     
+}
+.test{
+    border: 2px solid red;
+    height: 320px;
+}
+.mob{
+    border: 2px solid green;
+    height: 500px;
+    background-color: azure;
 }
