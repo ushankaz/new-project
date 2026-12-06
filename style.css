@@ -33,6 +33,26 @@ p{
     width: 15%;
     height: 40%;   
 }
+.stone{
+    width: 15%;
+    height: 40%;
+}
+.zabor{
+    width: 15%;
+    height: 40%;
+}
+.instr{
+    width: 15%;
+    height: 40%;
+}
+.eat{
+    width: 15%;
+    height: 40%;
+}
+.prochie{
+    width: 15%;
+    height: 40%;
+}
 
 
 
@@ -57,6 +77,7 @@ header{
     background: url(z.jpg);
     background-size: cover ;
     position: relative;
+    cursor: pointer;
 }
 .btn2 p{
     position: absolute;
@@ -72,6 +93,7 @@ header{
     background: url(d.jpg);
     background-size: cover ;
     position: relative;  
+    cursor: pointer;
 }
 .btn3 p{
     position: absolute;
@@ -87,6 +109,7 @@ header{
     background: url(k.png);
     background-size: cover ;
     position: relative;  
+    cursor: pointer;
 }
 .btn4 p{
     position: absolute;
@@ -107,7 +130,7 @@ header{
 }
 .block{
     border: 2px solid green;
-    height: 1000px;
+    height: 800px;
     background-color: greenyellow;
 }
 .items{
